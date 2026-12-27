@@ -18,6 +18,7 @@ If you want to contribute to this list (please do), send me a pull request or co
   - [Java](#java)
   - [JavaScript](#javascript)
   - [JSP](#jsp)
+  - [Lisp](#lisp)
   - [.NET](#net)
   - [Perl](#perl)
   - [PHP](#php)
@@ -81,6 +82,10 @@ If you want to contribute to this list (please do), send me a pull request or co
 #### JSP
 
 * [JSPPP](http://jsppp.sourceforge.net/) - Indentor for JSP files in various styles.
+
+#### Lisp
+
+* [sift](https://github.com/jjba23/sift) - Idempotent formatter, rule-based linter and language server for Scheme, Racket, Emacs Lisp and Common Lisp.
 
 #### .NET
 
